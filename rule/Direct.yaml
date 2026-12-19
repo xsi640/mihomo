@@ -189,3 +189,6 @@ payload:
   - IP-CIDR,218.78.212.185/32,no-resolve
   - IP-CIDR,221.12.2.50/32,no-resolve
 
+  # 头号玩家
+  - DOMAIN-SUFFIX,ns45.net,DIRECT
+  - DOMAIN-SUFFIX,ns45.com,DIRECT
