@@ -192,3 +192,6 @@ payload:
   # 头号玩家
   - DOMAIN-SUFFIX,ns45.net,DIRECT
   - DOMAIN-SUFFIX,ns45.com,DIRECT
+
+  # APPLE
+  - DOMAIN-SUFFIX,apple.com,DIRECT
